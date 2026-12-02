@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Blocra-HQ/blocra-frontend/main/public/blocra-logo.png" width="96" alt="BlocRA logo" />
+<img src="https://raw.githubusercontent.com/Blocra-HQ/.github/main/profile/assets/logo.png" width="96" alt="BlocRA logo: a B built from stacked blocks" />
 
 # BlocRA
 
